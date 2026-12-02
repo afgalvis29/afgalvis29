@@ -3,7 +3,7 @@
 </h1>
 
 <h3 align="center">
-  BI Analyst · Power BI Developer · Data & Process Automation
+  Data Analyst · Automation Lead · BI Developer
 </h3>
 
 <p align="center">
@@ -22,13 +22,12 @@
 
 ## 🙋 About me
 
-Industrial Engineer turned Data Analyst with **3+ years of experience**
-building ETL pipelines, Power BI dashboards, and automated reporting
-systems across industries like **insurance, real estate, energy and public utilities**.
-Lately I turn long manual processes into Python tools that read e-mails, extract PDF data and deliver validated reports.
+Industrial Engineer turned Data Analyst with **3+ years of experience** building ETL pipelines, Power BI dashboards and
+automated reporting across **insurance, real estate, energy and public utilities**.
+Today I lead process automation for a commercial area: I turn long manual processes into Python tools with rules
+engines, audit trails and SQL history — **≈130 hours of manual work freed every month** in my first three months.
 
-
-📍 Bogotá, Colombia  |  🌐 Open to full remote opportunities
+📍 Bogotá, Colombia  |  🌐 Open to full remote opportunities
 
 ---
 
@@ -58,21 +57,45 @@ Lately I turn long manual processes into Python tools that read e-mails, extract
 
 ---
 
-## 📂 Featured projects
+## ⚡ Impact at a glance
 
-| Project | Preview | Tools | Impact |
-|---------|---------|-------|--------|
-| [🤖 Document Flow Automator](https://github.com/afgalvis29/doctflow_automator) | <img src="https://github.com/afgalvis29/doctflow_automator/blob/main/docs/portada.png" width="200"/> | Python · pandas · pdfplumber · Selenium · Outlook | Replaced a 20-step manual daily report with a one-menu pipeline: e-mail → portal → PDF extraction → validated report |
-| [📊 Sales & Operations Dashboard](https://github.com/afgalvis29/-Dashboard-de-Ventas-y-Operaciones) | <img src="https://github.com/user-attachments/assets/ef4add83-e33d-445b-b250-4ca9b49e7553" width="200"/> | Power BI · Excel | Multi-country KPI tracking with MoM & YoY analysis |
-| [⚙️ Operational KPI Dashboard](https://github.com/afgalvis29/operational-kpi-dashboard) | <img src="https://github.com/user-attachments/assets/46546d78-17db-490d-a762-90fc4a25a813" width="200"/> | Looker Studio · AppScript · Sheets | Reduced daily analysis from 30 min → 3 min |
-| [🌐 Freelance Market Intelligence](https://github.com/afgalvis29/freelance-market-intelligence) | <img src="https://github.com/user-attachments/assets/7c865867-e22d-457a-b23c-7c6f26fcefd6" width="200"/> | Power BI · Excel | Competitive analysis across 5 platforms & 5M+ mapped markets |
+| | |
+|---|---|
+| ⏱️ **≈130 h / month** | of manual work freed by 11 tools in daily use |
+| 🗂️ **1–2 h → 15 min** | per bulk data load, with 100 % traceability |
+| 📑 **3 h → 20 min** | monthly external-audit report, fully reconciled |
+| ✅ **100 %** | match with manual reviews on 1,255 validated records |
+
+## 🏆 Featured projects
+
+| Project | Preview | Impact |
+|---|---|---|
+| [🧠 **NÚCLEO — Account Data Hub**](https://github.com/afgalvis29/nucleo_account_hub)<br/><sub>Python · SQLite · Microsoft Forms · Outlook</sub> | <img src="https://github.com/afgalvis29/nucleo_account_hub/raw/main/docs/portada.png" width="260"/> | Request intake → rules engine → bulk loads → error triage → SQL history. **1–2 h → 15 min per load**, every change traceable |
+| [🤖 **DocFlow Automator**](https://github.com/afgalvis29/doctflow_automator)<br/><sub>Python · Selenium · pdfplumber · Outlook</sub> | <img src="https://github.com/afgalvis29/doctflow_automator/raw/main/docs/portada.png" width="260"/> | Bulk document download and daily reporting. **20 manual steps → 1 menu**, 100 % match by case ID |
+| [📑 **Audit Report Builder**](https://github.com/afgalvis29/audit_report_builder)<br/><sub>Python · pandas · openpyxl</sub> | <img src="https://github.com/afgalvis29/audit_report_builder/raw/main/docs/portada.png" width="260"/> | Monthly external-audit report with automatic reconciliation. **3 h → 20 min** |
+| [📬 **Case Response Automator**](https://github.com/afgalvis29/case_response_automator)<br/><sub>Python · OCR · PyMuPDF · Outlook</sub> | <img src="https://github.com/afgalvis29/case_response_automator/raw/main/docs/portada.png" width="260"/> | 3 shared inboxes classified by PDF content, safe writes to case bases, legal deadlines tracked |
+| [📊 **Sales & Operations Dashboard**](https://github.com/afgalvis29/-Dashboard-de-Ventas-y-Operaciones)<br/><sub>Power BI · Excel</sub> | <img src="https://github.com/user-attachments/assets/ef4add83-e33d-445b-b250-4ca9b49e7553" width="260"/> | Multi-country KPI tracking with MoM & YoY analysis |
+
+## 🧰 More automation & data projects
+
+| Project | What it solves | Impact |
+|---|---|---|
+| [census_review_engine](https://github.com/afgalvis29/census_review_engine) | Vendor data-quality gate: 16 validation rules, traffic-light review | 1 h → 15 min per delivery |
+| [account_lookup_assistant](https://github.com/afgalvis29/account_lookup_assistant) | Account queries and formal requests, invoice explained line by line | ~20 min → ~2 min per query |
+| [daily_service_report](https://github.com/afgalvis29/daily_service_report) | Daily partner report with business-day rules | 100 % match with past reports |
+| [invoice_sample_qa](https://github.com/afgalvis29/invoice_sample_qa) | Reproducible stratified invoice sample | same seed, same sample |
+| [municipal_subsidy_reports](https://github.com/afgalvis29/municipal_subsidy_reports) | Per-entity reports with document-expiry checks | 0 expired documents filed |
+| [subsidy_claim_automator](https://github.com/afgalvis29/subsidy_claim_automator) | Monthly claim package: checklist, reconciliation, Word/PDF | 0 missing documents |
+| [operational-kpi-dashboard](https://github.com/afgalvis29/operational-kpi-dashboard) | Looker Studio + AppScript operational KPIs | 30 min → 3 min daily analysis |
+| [freelance-market-intelligence](https://github.com/afgalvis29/freelance-market-intelligence) | Competitive analysis across 5 platforms | 5M+ mapped markets |
+| [📚 automation-case-studies](https://github.com/afgalvis29/automation-case-studies) | **Start here:** the problems, the solutions and the numbers | ≈130 h / month freed |
 
 ---
 
 ## 💼 Experience
 
-**Senior Commercial Data Analyst — Área Limpia** · MES 2026–Present
-Billing & regulatory data · Python process automation · PDF data extraction
+**Senior Commercial Professional (Data & Automation Lead) — Public-services company** · Sep 2026–Present
+11 Python automation tools in daily use · SQL data hub with audit trail · data-quality gates · ≈130 h/month freed
 
 **Data Analyst — Chubb (via Connect Support)** · Oct 2025–Aug 2026
 ETL for Marine P&C insurance · 9 LATAM countries · ML-assisted extraction
@@ -109,5 +132,5 @@ Risk dashboards for 1,000+ vendors · KPI reporting
 ---
 
 <p align="center">
-  <i>Available for BI Analyst · Power BI Developer · Data & Automation roles — full remote</i>
+  <i>Available for Data Analyst · Automation Lead · BI Developer roles — full remote</i>
 </p>
